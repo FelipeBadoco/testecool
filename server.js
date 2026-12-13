@@ -64,8 +64,8 @@ const server = http.createServer((req, res) => {
 </head>
 <body>
   <div class="card">
-    <span class="badge">Deploy ativo via Coolify</span>
-    <h1>Teste CI/CD GitHub Actions</h1>
+    <span class="badge">Deploy automático funcionando!</span>
+    <h1>Teste CI/CD GitHub Actions — v2</h1>
     <div class="item"><span class="label">Versão:</span><span class="value">${APP_VERSION}</span></div>
     <div class="item"><span class="label">Commit:</span><span class="value">${GIT_SHA}</span></div>
     <div class="item"><span class="label">Build (UTC):</span><span class="value">${BUILD_DATE}</span></div>
